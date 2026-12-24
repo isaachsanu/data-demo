@@ -1,0 +1,19 @@
+﻿EventID,EventDate,Title,Result,Reason
+evt-0065@dummy.example,2026-09-08,Gear maintenance,Skipped,Not a job (no Fee or Client line)
+evt-0066@dummy.example,2026-09-15,Birthday party,Skipped,Not a job (no Fee or Client line)
+evt-0068@dummy.example,2026-09-16,Website update,Skipped,Not a job (no Fee or Client line)
+evt-0060@dummy.example,2026-09-16,Dentist,Skipped,Not a job (no Fee or Client line)
+evt-0069@dummy.example,2026-09-17,Weekly planning,Skipped,Not a job (no Fee or Client line)
+evt-0064@dummy.example,2026-09-26,Buy printer ink,Skipped,Not a job (no Fee or Client line)
+evt-0072@dummy.example,2026-10-09,Lunch with Sam,Skipped,Not a job (no Fee or Client line)
+evt-0057@dummy.example,2026-10-09,Event Photography,Skipped,Client present but Fee line is missing
+evt-0070@dummy.example,2026-10-16,Car service,Skipped,Not a job (no Fee or Client line)
+evt-0056@dummy.example,2026-10-22,Real Estate Tour,Warning,Imported without a Client line (set to UNASSIGNED)
+evt-0061@dummy.example,2026-10-24,Gym,Skipped,Not a job (no Fee or Client line)
+evt-0073@dummy.example,2026-10-25,Order backdrops,Skipped,Not a job (no Fee or Client line)
+evt-0058@dummy.example,2026-11-02,Product Shoot,Skipped,Client present but Fee line is missing
+evt-0063@dummy.example,2026-11-09,Call with accountant,Skipped,Not a job (no Fee or Client line)
+evt-0062@dummy.example,2026-11-14,Family dinner,Skipped,Not a job (no Fee or Client line)
+evt-0059@dummy.example,2026-11-18,Brand Campaign Day,Skipped,Invalid fee: 'TBD'
+evt-0067@dummy.example,2026-11-19,Haircut,Skipped,Not a job (no Fee or Client line)
+evt-0071@dummy.example,2026-11-22,Yoga class,Skipped,Not a job (no Fee or Client line)

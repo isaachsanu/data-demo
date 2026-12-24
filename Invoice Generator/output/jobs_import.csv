@@ -1,0 +1,57 @@
+﻿EventID,JobDate,JobName,Client,Fee,Seq
+evt-0003@dummy.example,2026-09-01,Brand Campaign Day,Riverbend Realty,640.00,1
+evt-0020@dummy.example,2026-09-02,Real Estate Tour,Bluebird Cafe,120.00,2
+evt-0026@dummy.example,2026-09-02,Food & Beverage Menu Shoot,Atlas Home Goods,260.00,3
+evt-0049@dummy.example,2026-09-04,Family Mini Session,Atlas Home Goods,80.00,4
+evt-0031@dummy.example,2026-09-07,Product Shoot,Cedar Point Dental,160.00,5
+evt-0030@dummy.example,2026-09-09,Family Mini Session,Riverbend Realty,150.00,6
+evt-0024@dummy.example,2026-09-11,Q&A Panel – Event Coverage,Sunrise Fitness Club,380.00,7
+evt-0045@dummy.example,2026-09-13,Portrait Session,Maple & Pine Bakery,160.00,8
+evt-0010@dummy.example,2026-09-17,Brand Campaign Day,Riverbend Realty,500.00,9
+evt-0022@dummy.example,2026-09-20,Food & Beverage Menu Shoot,Willow Creek Events,280.00,10
+evt-0043@dummy.example,2026-09-21,Wedding Coverage,Willow Creek Events,540.00,11
+evt-0035@dummy.example,2026-09-23,Real Estate Tour,Bluebird Cafe,140.00,12
+evt-0018@dummy.example,2026-09-24,Food & Beverage Menu Shoot,Bluebird Cafe,280.00,13
+evt-0051@dummy.example,2026-09-26,Charity Gala – Pro Bono Coverage,Bluebird Cafe,0.00,14
+evt-0032@dummy.example,2026-09-28,Portrait Session,Cedar Point Dental,140.00,15
+evt-0021@dummy.example,2026-10-02,Food & Beverage Menu Shoot,Riverbend Realty,220.00,16
+evt-0050@dummy.example,2026-10-03,Destination Wedding – Two Days,Willow Creek Events,1250.00,17
+evt-0048@dummy.example,2026-10-03,Wedding Coverage,Cedar Point Dental,560.00,18
+evt-0036@dummy.example,2026-10-06,Wedding Coverage,Cedar Point Dental,610.00,19
+evt-0014@dummy.example,2026-10-08,Real Estate Tour,Riverbend Realty,160.00,20
+evt-0017@dummy.example,2026-10-11,Portrait Session,Sunrise Fitness Club,250.00,21
+evt-0034@dummy.example,2026-10-15,Real Estate Tour,Orchid Hotel Group,140.00,22
+evt-0038@dummy.example,2026-10-16,Portrait Session,Orchid Hotel Group,170.00,23
+evt-0052@dummy.example,2026-10-17,Portrait Session,Cedar Point Dental,350.00,24
+evt-0007@dummy.example,2026-10-18,Q&A Panel – Event Coverage,Harbor Lane Studio,310.00,25
+evt-0005@dummy.example,2026-10-19,Corporate Headshots,Willow Creek Events,290.00,26
+evt-0056@dummy.example,2026-10-22,Real Estate Tour,UNASSIGNED,180.00,27
+evt-0037@dummy.example,2026-10-23,Wedding Coverage,Willow Creek Events,590.00,28
+evt-0044@dummy.example,2026-10-24,Real Estate Tour,Sunrise Fitness Club,220.00,29
+evt-0002@dummy.example,2026-10-24,Q&A Panel – Event Coverage,Cedar Point Dental,410.00,30
+evt-0033@dummy.example,2026-10-25,Product Shoot,Sunrise Fitness Club,270.00,31
+evt-0041@dummy.example,2026-10-26,Wedding Coverage,Maple & Pine Bakery,530.00,32
+evt-0028@dummy.example,2026-10-28,Brand Campaign Day,Sunrise Fitness Club,600.00,33
+evt-0011@dummy.example,2026-10-31,Wedding Coverage,Atlas Home Goods,640.00,34
+evt-0012@dummy.example,2026-10-31,Wedding Coverage,Bluebird Cafe,650.00,35
+evt-0015@dummy.example,2026-11-02,Q&A Panel – Event Coverage,Cedar Point Dental,360.00,36
+evt-0004@dummy.example,2026-11-02,Wedding Coverage,Harbor Lane Studio,590.00,37
+evt-0008@dummy.example,2026-11-03,Real Estate Tour,Cedar Point Dental,190.00,38
+evt-0019@dummy.example,2026-11-03,Wedding Coverage,Sunrise Fitness Club,650.00,39
+evt-0016@dummy.example,2026-11-03,Brand Campaign Day,Cedar Point Dental,640.00,40
+evt-0042@dummy.example,2026-11-04,Family Mini Session,Maple & Pine Bakery,100.00,41
+evt-0025@dummy.example,2026-11-04,Product Shoot,Sunrise Fitness Club,400.00,42
+evt-0001@dummy.example,2026-11-05,Wedding Coverage,Cedar Point Dental,550.00,43
+evt-0009@dummy.example,2026-11-07,Q&A Panel – Event Coverage,Atlas Home Goods,370.00,44
+evt-0053@dummy.example,2026-11-07,Product Shoot,Atlas Home Goods,275.50,45
+evt-0006@dummy.example,2026-11-08,Family Mini Session,Cedar Point Dental,90.00,46
+evt-0023@dummy.example,2026-11-09,Q&A Panel – Event Coverage,Orchid Hotel Group,370.00,47
+evt-0013@dummy.example,2026-11-10,Real Estate Tour,Sunrise Fitness Club,200.00,48
+evt-0040@dummy.example,2026-11-12,Q&A Panel – Event Coverage,Sunrise Fitness Club,280.00,49
+evt-0054@dummy.example,2026-11-14,Corporate Headshots,Orchid Hotel Group,300.00,50
+evt-0055@dummy.example,2026-11-14,Family Mini Session,Maple & Pine Bakery,120.00,51
+evt-0029@dummy.example,2026-11-15,Brand Campaign Day,Orchid Hotel Group,550.00,52
+evt-0047@dummy.example,2026-11-17,Portrait Session,Willow Creek Events,180.00,53
+evt-0046@dummy.example,2026-11-17,Family Mini Session,Bluebird Cafe,130.00,54
+evt-0039@dummy.example,2026-11-19,Food & Beverage Menu Shoot,Maple & Pine Bakery,260.00,55
+evt-0027@dummy.example,2026-11-22,Portrait Session,Willow Creek Events,250.00,56

@@ -1,0 +1,3 @@
+# import_calendar.py and make_dummy_calendar.py use only the Python standard library.
+# dev/build_workbook.py (rebuilds the dummy workbook) needs:
+openpyxl>=3.1
